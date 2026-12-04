@@ -4,24 +4,24 @@ PRODID:-//Prep Desk//Notices//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Prep Desk deadlines
 BEGIN:VEVENT
-UID:a7c82c253992a66cecee6883b31320b6@prepdesk
-DTSTAMP:20261204T075907Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Last date: UPSC CDS 1 2027 Notification (451 Vacancies)
-DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932\nConfirm the date on the official site.
-END:VEVENT
-BEGIN:VEVENT
 UID:cb788be0990f2c019dacd85175dfee61@prepdesk
-DTSTAMP:20261204T075907Z
+DTSTAMP:20261204T205525Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Last date: UPSC NDA & NA I 2027 Notification (394 Vacancies)
 DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/upsc-nda-na-i-2027-notification-3086939\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
+UID:a7c82c253992a66cecee6883b31320b6@prepdesk
+DTSTAMP:20261204T205525Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Last date: UPSC CDS 1 2027 Notification (451 Vacancies)
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
 UID:e0e0cc620c4bed6873d62ae4544a1cb2@prepdesk
-DTSTAMP:20261204T075907Z
+DTSTAMP:20261204T205525Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last date: OPSC Insurance Medical Officer Online Form 2026 (58 Vacancy)
@@ -29,7 +29,7 @@ DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/opsc-insurance-m
 END:VEVENT
 BEGIN:VEVENT
 UID:5feeb706029e3a020628de2f0ad99b70@prepdesk
-DTSTAMP:20261204T075907Z
+DTSTAMP:20261204T205525Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last date: OSSC Various Posts Online Form 2026 (132 Vacancy)
