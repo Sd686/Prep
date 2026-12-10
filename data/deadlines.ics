@@ -4,40 +4,48 @@ PRODID:-//Prep Desk//Notices//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Prep Desk deadlines
 BEGIN:VEVENT
-UID:2d93792cad502f3425cf36c4e3240522@prepdesk
-DTSTAMP:20261210T031201Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Last date: SSB Odisha Junior Assistant Answer Key 2026 Date Out
-DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/ssb-odisha-junior-assistant-answer-key-2026-3088862\nConfirm the date on the official site.
+UID:947330e0ddc01310faea7dc824f8dbb5@prepdesk
+DTSTAMP:20261210T225443Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Last date: SSC JE Telecom Answer Key 2026
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/ssc-je-telecom-answer-key-2026-3089276\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
 UID:352b12287b6de1eec4973d32408384f8@prepdesk
-DTSTAMP:20261210T031201Z
+DTSTAMP:20261210T225443Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Last date: OSSC CGL Specialist Answer Key 2026
 DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/ossc-cgl-specialist-answer-key-2026-3088864\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
-UID:a7c82c253992a66cecee6883b31320b6@prepdesk
-DTSTAMP:20261210T031201Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Last date: UPSC CDS 1 2027 Notification (451 Vacancies)
-DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932\nConfirm the date on the official site.
+UID:2d93792cad502f3425cf36c4e3240522@prepdesk
+DTSTAMP:20261210T225443Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Last date: SSB Odisha Junior Assistant Answer Key 2026 Date Out
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/ssb-odisha-junior-assistant-answer-key-2026-3088862\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
 UID:cb788be0990f2c019dacd85175dfee61@prepdesk
-DTSTAMP:20261210T031201Z
+DTSTAMP:20261210T225443Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Last date: UPSC NDA & NA I 2027 Notification (394 Vacancies)
 DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/upsc-nda-na-i-2027-notification-3086939\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
+UID:a7c82c253992a66cecee6883b31320b6@prepdesk
+DTSTAMP:20261210T225443Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Last date: UPSC CDS 1 2027 Notification (451 Vacancies)
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
 UID:e0e0cc620c4bed6873d62ae4544a1cb2@prepdesk
-DTSTAMP:20261210T031201Z
+DTSTAMP:20261210T225443Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last date: OPSC Insurance Medical Officer Online Form 2026 (58 Vacancy)
@@ -45,7 +53,7 @@ DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/opsc-insurance-m
 END:VEVENT
 BEGIN:VEVENT
 UID:5feeb706029e3a020628de2f0ad99b70@prepdesk
-DTSTAMP:20261210T031201Z
+DTSTAMP:20261210T225443Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last date: OSSC Various Posts Online Form 2026 (132 Vacancy)
