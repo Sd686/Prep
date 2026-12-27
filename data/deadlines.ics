@@ -4,8 +4,24 @@ PRODID:-//Prep Desk//Notices//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Prep Desk deadlines
 BEGIN:VEVENT
+UID:c2db659a3cc5b257f8c585b6d37f5f40@prepdesk
+DTSTAMP:20261227T132654Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Last date: AIIMS Bhubaneswar Recruitment 2026 – Apply for 5 Research Scientist\, Technical Support & Nurse Posts
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/aiims-bhubaneswar-recruitment-2026-apply-for-5-research-scientist-technical-support-nurse-/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:818971d65cc6bfa6236c64c67ab5d570@prepdesk
+DTSTAMP:20261227T132654Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Last date: National Forensic Sciences University NFSU Bhubaneswar Recruitment 2027 for 3 JSO\, LA\, SSA Posts
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/national-forensic-sciences-university-nfsu-bhubaneswar-recruitment-2027-for-3-jso-la-ssa-p/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
 UID:ea6cd72d3572a044fc9a983fc9fd02a6@prepdesk
-DTSTAMP:20261227T055249Z
+DTSTAMP:20261227T132654Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Last date: Goa SSC Group C Online Form 2026 (676 Vacancy)
@@ -13,7 +29,7 @@ DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/goa-ssc-group-c-
 END:VEVENT
 BEGIN:VEVENT
 UID:875ae1d8f66beb6647dddfa47dd6af5f@prepdesk
-DTSTAMP:20261227T055249Z
+DTSTAMP:20261227T132654Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last date: Manipur SSC Special Primary Teacher Online Form 2026
