@@ -4,32 +4,88 @@ PRODID:-//Prep Desk//Notices//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Prep Desk deadlines
 BEGIN:VEVENT
-UID:6ed0d233a7e6fcd886e7f50a421f2e8e@prepdesk
-DTSTAMP:20261231T063308Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Last date: OSSSC Various Posts Online Form 2026 (1712 Vacancy)
-DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/osssc-recruitment-2026-junior-assistant-3095372\nConfirm the date on the official site.
+UID:a5335ca6e88036ee8fdd328610e4bd3c@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Last date: CIPET School for Advanced Research in Petrochemicals (SARP)-LARPM Recruitment 2026 for 10 Posts
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/cipet-school-for-advanced-research-in-petrochemicals-sarp-larpm-recruitment-2026-for-10-po/\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
-UID:9ef896df128e1bb7c9e25adf3fc10318@prepdesk
-DTSTAMP:20261231T063308Z
+UID:8a77d11ce9b9524684f3492a7619ce18@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last date: OHPC Medical Officer Recruitment 2026 – Apply Offline for 2 Posts
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/ohpc-medical-officer-recruitment-2026-apply-offline-for-2-posts/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:ec258d6846f2d8a5c77929eb2cc6590e@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Last date: OPTCL Chief General Manager IT Recruitment 2026-2027 – 1 Post
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/optcl-chief-general-manager-it-recruitment-2026-2027-1-post/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:edb66cbe25246c3c9d3cd0a0e8c7f2c0@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Last date: OSSC Junior Executive Assistant Recruitment 2027 for 128 Posts
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/ossc-junior-executive-assistant-recruitment-2027-for-128-posts/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef9673d2c4733e4c8e13794fba3c2be@prepdesk
+DTSTAMP:20261231T195456Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:Last date: OSSSC Pharmacy Officer Online Form 2026 (1108 Vacancy)
-DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/osssc-pharmacy-officer-recruitment-2026-3095364\nConfirm the date on the official site.
+SUMMARY:Last date: OSSSC Pharmacy Officer Recruitment 2027 for 1108 Posts
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/osssc-pharmacy-officer-recruitment-2027-for-1108-posts/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea8652ce2ae36be29eaff645fe171330@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Last date: OSSSC Combined Recruitment Examination (CRE) Junior Assistant & Junior Assistant (Welfare) Recruitme
+DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/osssc-combined-recruitment-examination-cre-junior-assistant-junior-assistant-welfare-recru/\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:f0a8270de050d976099e49429875cb00@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Last date: OPSC Various Posts Online Form 2026 (187 Vacancy)
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/opsc-recruitment-2026-odisha-administrative-service-3095725\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
 UID:ed1c7e9024d1c208d4c8d6b20b6c05a0@prepdesk
-DTSTAMP:20261231T063308Z
+DTSTAMP:20261231T195456Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Last date: OSSC Various Posts Online Form 2026 (128 Vacancy)
 DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/ossc-recruitment-2026-junior-executive-assistant-3095410\nConfirm the date on the official site.
 END:VEVENT
 BEGIN:VEVENT
+UID:9ef896df128e1bb7c9e25adf3fc10318@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Last date: OSSSC Pharmacy Officer Online Form 2026 (1108 Vacancy)
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/osssc-pharmacy-officer-recruitment-2026-3095364\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed0d233a7e6fcd886e7f50a421f2e8e@prepdesk
+DTSTAMP:20261231T195456Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Last date: OSSSC Various Posts Online Form 2026 (1712 Vacancy)
+DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/osssc-recruitment-2026-junior-assistant-3095372\nConfirm the date on the official site.
+END:VEVENT
+BEGIN:VEVENT
 UID:818971d65cc6bfa6236c64c67ab5d570@prepdesk
-DTSTAMP:20261231T063308Z
+DTSTAMP:20261231T195456Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Last date: National Forensic Sciences University NFSU Bhubaneswar Recruitment 2027 for 3 JSO\, LA\, SSA Posts
@@ -37,18 +93,10 @@ DESCRIPTION:Odisha IndGovtJobs\nhttps://odisha.indgovtjobs.net/national-forensic
 END:VEVENT
 BEGIN:VEVENT
 UID:ea6cd72d3572a044fc9a983fc9fd02a6@prepdesk
-DTSTAMP:20261231T063308Z
+DTSTAMP:20261231T195456Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Last date: Goa SSC Group C Online Form 2026 (676 Vacancy)
 DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/goa-ssc-group-c-recruitment-2026-3090472\nConfirm the date on the official site.
-END:VEVENT
-BEGIN:VEVENT
-UID:875ae1d8f66beb6647dddfa47dd6af5f@prepdesk
-DTSTAMP:20261231T063308Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Last date: Manipur SSC Special Primary Teacher Online Form 2026
-DESCRIPTION:FreeJobAlert\nhttps://www.freejobalert.com/articles/manipur-ssc-special-primary-teacher-recruitment-2026-3060112\nConfirm the date on the official site.
 END:VEVENT
 END:VCALENDAR
